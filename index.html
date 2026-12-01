@@ -380,15 +380,8 @@
             </ul>
 
             <div class="mt-5 rounded-2xl border-2 border-dashed border-laranja bg-pele px-5 py-4">
-              <div class="flex items-start justify-between gap-3">
-                <div>
-                  <p class="rotulo text-xs">Kit + dois dias de desfile</p>
-                  <p class="mt-1 text-sm text-tinta/60">De <s class="font-semibold whitespace-nowrap" data-valor="bandeiras">R$ 0,00</s></p>
-                </div>
-                <span class="shrink-0 bg-laranja text-white text-xs sm:text-sm font-extrabold px-3 py-1.5 rounded-full border-2 border-tinta shadow-[2px_2px_0_#2B1610] whitespace-nowrap">5% OFF</span>
-              </div>
-              <p class="mt-2 text-sm font-semibold text-tinta/80">na reserva antecipada por</p>
-              <p class="titulo-preto !text-laranja text-4xl sm:text-5xl whitespace-nowrap" data-valor="bandeirasDesconto">R$ 0,00</p>
+              <p class="rotulo text-xs">Kit + dois dias de desfile</p>
+              <p class="mt-2 titulo-preto !text-laranja text-4xl sm:text-5xl whitespace-nowrap" data-valor="bandeiras">R$ 0,00</p>
             </div>
 
             <form id="formBandeiras" class="mt-6 space-y-4 flex-1 flex flex-col" novalidate>
@@ -707,8 +700,7 @@
     const VALORES_KIT = {
       paisFilhos:         'R$ 79,90',
       paisFilhosDesconto: 'R$ 75,90',   // com 5% de desconto
-      bandeiras:          'R$ 79,90',
-      bandeirasDesconto:  'R$ 75,90',   // com 5% de desconto
+      bandeiras:          'R$ 79,90',   // valor cheio (desconto de 5% encerrado)
       avulso:             'R$ 54,90'    // abadá avulso (abadá + lenço branco + lenço laranja)
     };
     /* ===================================================== */
@@ -913,7 +905,7 @@
 
       enviarInscricao({
         tipo: 'bandeiras', nome: nome.value.trim(), whatsapp: tel.value, tamanho: tam.value,
-        valorKit: VALORES_KIT.bandeirasDesconto
+        valorKit: VALORES_KIT.bandeiras
       }, form, {
         titulo: 'Inscrição recebida!',
         texto: `Seu lugar na <strong>Ala das Bandeiras</strong> foi registrado. Em breve nossa equipe chama você no WhatsApp ${esc(tel.value)} para confirmar o pagamento do Kit Abadá Desfile.`
