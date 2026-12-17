@@ -71,3 +71,12 @@ ALA ESGOTADA (Ala Pais e Filhos — esgotou em 2027)
     index.html E tire 'paisFilhos' de ALAS_ESGOTADAS em api/_lib.js (e _lib.js).
   • Para esgotar outra ala: faça o mesmo ao contrário (data-esgotada no card +
     nome do setor em ALAS_ESGOTADAS) e adicione as classes so-esgotada/so-aberta.
+
+
+MAQUETE 3D DO DESFILE (link reservado)
+  • Arquivo: desfile-3d-k7m2q9.html → abre em https://SEU-SITE.vercel.app/desfile-3d-k7m2q9
+  • Não aparece no site público e não é indexada no Google (noindex no
+    vercel.json e na própria página). Só quem tiver o link consegue abrir.
+  • No painel /admin há o botão "🎪 Desfile 3D" que abre a maquete.
+  • Para trocar o link (se ele vazar): renomeie o arquivo e ajuste o mesmo nome
+    no vercel.json e no botão do admin.html.
