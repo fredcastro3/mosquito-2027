@@ -176,7 +176,7 @@
         <li><a href="#enredo" class="px-3 py-2 rounded-full hover:bg-pele hover:text-laranja transition">Conheça o Enredo</a></li>
         <li><a href="#alas"   class="px-3 py-2 rounded-full hover:bg-pele hover:text-laranja transition">Desfile em Nossas Alas</a></li>
         <li><a href="#samba"  class="px-3 py-2 rounded-full hover:bg-pele hover:text-laranja transition">Ouça o Samba</a></li>
-        <li><a href="#ensaios" class="px-3 py-2 rounded-full hover:bg-pele hover:text-laranja transition">Ensaios</a></li>
+        <li><a href="#ensaios" class="px-3 py-2 rounded-full hover:bg-pele hover:text-laranja transition">Ensaios e Eventos</a></li>
         <li><a href="#apoio"  class="px-3 py-2 rounded-full hover:bg-pele hover:text-laranja transition">Apoio Cultural</a></li>
         <li><a href="#abada"  class="ml-3 px-5 py-2 rounded-full btn-laranja font-bold">Garanta seu Abadá</a></li>
       </ul>
@@ -191,7 +191,7 @@
         <li><a href="#enredo" class="link-mobile block px-4 py-3 rounded-xl hover:bg-pele">Conheça o Enredo</a></li>
         <li><a href="#alas"   class="link-mobile block px-4 py-3 rounded-xl hover:bg-pele">Desfile em Nossas Alas</a></li>
         <li><a href="#samba"  class="link-mobile block px-4 py-3 rounded-xl hover:bg-pele">Ouça o Samba</a></li>
-        <li><a href="#ensaios" class="link-mobile block px-4 py-3 rounded-xl hover:bg-pele">Ensaios da Bateria</a></li>
+        <li><a href="#ensaios" class="link-mobile block px-4 py-3 rounded-xl hover:bg-pele">Ensaios e Eventos</a></li>
         <li><a href="#apoio"  class="link-mobile block px-4 py-3 rounded-xl hover:bg-pele">Apoio Cultural</a></li>
         <li><a href="#abada"  class="link-mobile block px-4 py-3 rounded-xl btn-laranja text-center mt-2">Garanta seu Abadá</a></li>
       </ul>
@@ -218,7 +218,7 @@
         <a href="#enredo" class="btn-branco font-bold px-6 py-3.5 rounded-full">Conheça o Enredo</a>
         <a href="#alas"   class="btn-branco font-bold px-6 py-3.5 rounded-full">Desfile em Nossas Alas</a>
         <a href="#samba"  class="btn-branco font-bold px-6 py-3.5 rounded-full">▶ Ouça o Samba</a>
-        <a href="#ensaios" class="btn-branco font-bold px-6 py-3.5 rounded-full">🥁 Ensaios da Bateria</a>
+        <a href="#ensaios" class="btn-branco font-bold px-6 py-3.5 rounded-full">🥁 Ensaios e Eventos</a>
         <a href="#apoio"  class="btn-branco font-bold px-6 py-3.5 rounded-full">Apoio Cultural</a>
         <a href="#abada"  class="btn-laranja font-bold px-6 py-3.5 rounded-full">Garanta seu Abadá</a>
       </div>
@@ -542,7 +542,7 @@
   </section>
 
   <!-- =========================================================
-       ENSAIOS DA BATERIA — metade laranja / metade branca, igual à arte
+       ENSAIOS E EVENTOS — metade laranja / metade branca, igual à arte
   ========================================================== -->
   <section id="ensaios" class="fundo-estrelas relative overflow-hidden py-20 md:py-28 scroll-mt-16">
     <div class="fundo-laranja absolute inset-x-0 top-0 h-[24rem] md:h-[30rem]"></div>
@@ -550,12 +550,12 @@
     <div class="relative max-w-6xl mx-auto px-4 sm:px-6">
       <div class="text-center revelar">
         <p class="rotulo !text-white/90 text-lg">✦ Bateria Laranja Furiosa ✦</p>
-        <h2 class="mt-2 titulo-branco text-5xl md:text-6xl [text-shadow:3px_3px_0_#2B1610]">Ensaios da Bateria</h2>
+        <h2 class="mt-2 titulo-branco text-5xl md:text-6xl [text-shadow:3px_3px_0_#2B1610]">Ensaios e Eventos</h2>
         <p class="mt-4 text-white/90 max-w-2xl mx-auto">Chega junto para ensaiar, aprender o samba e entrar no ritmo da caravana!</p>
       </div>
 
       <!-- Box único: cigana | informações | cigano (recortes da arte, apoiados na base do box) -->
-      <div class="revelar mt-12 card !shadow-[8px_8px_0_#2B1610] overflow-hidden grid grid-cols-2 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.35fr)_minmax(0,1fr)] items-end">
+      <div class="revelar mt-12 card !shadow-[8px_8px_0_#2B1610] overflow-hidden grid grid-cols-2 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.7fr)_minmax(0,0.85fr)] items-end">
         <!-- Cigana -->
         <div class="order-2 lg:order-1 flex items-end justify-start pt-4 lg:pt-10 lg:-mr-6">
           <img src="img/cigana.png" width="515" height="779" alt="Cigana tocando pandeiro" class="block w-full max-w-[22rem] h-auto" loading="lazy" />
@@ -563,8 +563,15 @@
 
         <!-- Informações -->
         <div class="order-1 lg:order-2 col-span-2 lg:col-span-1 self-center flex flex-col text-center p-6 sm:p-10 lg:px-4 lg:py-12 relative z-10">
-          <p class="rotulo text-base">Todas as semanas</p>
-          <h3 class="mt-1 titulo-preto text-4xl sm:text-5xl">Segundas e Quartas</h3>
+          <p class="rotulo text-base">Calendário 2027</p>
+          <h3 class="mt-1 titulo-preto text-4xl sm:text-5xl">Agenda de Janeiro</h3>
+
+          <!-- Agenda (montada pelo JavaScript a partir da lista AGENDA, no fim da página).
+               Datas que já passaram saem sozinhas da lista. -->
+          <ul id="agendaLista" class="mt-6 flex flex-col gap-2 text-left"></ul>
+          <p id="agendaVazia" class="hidden mt-6 bg-pele rounded-2xl px-5 py-4 font-semibold">
+            A agenda de janeiro foi concluída! Novas datas em breve no <a href="https://www.instagram.com/mosquitobrotas/" target="_blank" rel="noopener" class="text-laranja underline">@mosquitobrotas</a>.
+          </p>
 
           <div class="mt-6 flex justify-center">
             <div class="bg-pele rounded-2xl px-10 py-4 text-center">
@@ -605,6 +612,7 @@
           <img src="img/cigano.png" width="493" height="750" alt="Cigano tocando caixa" class="block w-full max-w-[22rem] h-auto" loading="lazy" />
         </div>
       </div>
+
     </div>
   </section>
 
@@ -689,6 +697,65 @@
        JAVASCRIPT
   ========================================================== -->
   <script>
+    /* =====================================================
+       📅 AGENDA DE ENSAIOS E EVENTOS
+       Para incluir uma data, copie uma linha e ajuste.
+       data:  'AAAA-MM-DD'
+       tipo:  'ensaio' ou 'evento'
+       titulo: nome (opcional nos ensaios — padrão "Ensaio da Bateria")
+       extra: texto complementar (opcional)
+       selo:  destaque amarelo, ex.: 'Nova data' (opcional)
+       obs:   observação, ex.: 'Sujeito a alteração' (opcional)
+       Depois que o dia termina (horário de Brasília), a data sai do site sozinha.
+    ====================================================== */
+    const AGENDA = [
+      { data: '2027-01-07', tipo: 'ensaio' },
+      { data: '2027-01-09', tipo: 'ensaio', extra: '+ Roda de Samba na Casa da Criança 🪘' },
+      { data: '2027-01-12', tipo: 'ensaio', selo: 'Nova data' },
+      { data: '2027-01-14', tipo: 'ensaio' },
+      { data: '2027-01-16', tipo: 'evento', titulo: 'Pré-Carnaval Cultiva 🎉' },
+      { data: '2027-01-21', tipo: 'ensaio' },
+      { data: '2027-01-23', tipo: 'evento', titulo: 'Grito de Carnaval PM 📣', obs: 'Sujeito a alteração' },
+      { data: '2027-01-26', tipo: 'ensaio' },
+      { data: '2027-01-28', tipo: 'ensaio' },
+      { data: '2027-01-31', tipo: 'evento', titulo: 'Passagem de Som 🎛️', obs: 'Sujeito a alteração' }
+    ];
+
+    (function montarAgenda() {
+      const lista = document.getElementById('agendaLista');
+      const vazia = document.getElementById('agendaVazia');
+      if (!lista) return;
+      // Data de hoje em Brasília, no formato AAAA-MM-DD (para comparar com a lista)
+      const hoje = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Sao_Paulo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+      const DIAS = ['DOM', 'SEG', 'TER', 'QUA', 'QUI', 'SEX', 'SÁB'];
+      const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+      const proximas = AGENDA.filter((i) => i.data >= hoje).sort((a, b) => a.data.localeCompare(b.data));
+      if (!proximas.length) { vazia.classList.remove('hidden'); return; }
+
+      lista.innerHTML = proximas.map((i, n) => {
+        const [a, m, d] = i.data.split('-').map(Number);
+        const dia = DIAS[new Date(Date.UTC(a, m - 1, d)).getUTCDay()];
+        const evento = i.tipo === 'evento';
+        const titulo = i.titulo || 'Ensaio da Bateria';
+        const destaque = i.data === hoje ? 'Hoje' : (n === 0 ? 'Próximo' : '');
+        return `
+          <li class="flex items-start gap-3 rounded-xl border-2 ${evento ? 'border-tinta bg-pele' : 'border-laranja/25 bg-white'} px-3 py-2">
+            <span class="shrink-0 w-[7.2rem] whitespace-nowrap text-center border-2 border-tinta rounded-lg bg-white px-2 py-1 font-extrabold text-sm sm:text-base">
+              ${String(d).padStart(2, '0')}/${String(m).padStart(2, '0')} · ${dia}
+            </span>
+            <div class="flex flex-wrap items-center gap-x-2 gap-y-1 pt-1 min-w-0">
+              ${destaque ? `<span class="bg-laranja text-white text-[0.65rem] font-bold uppercase px-2 py-0.5 rounded-full">${destaque}</span>` : ''}
+              ${evento ? `<span class="bg-laranja text-white text-[0.65rem] font-bold uppercase px-2 py-0.5 rounded-full">★ Evento</span>` : ''}
+              <span class="${evento ? 'titulo-preto text-lg sm:text-xl leading-tight' : 'font-bold'}">${esc(titulo)}</span>
+              ${i.extra ? `<span class="text-sm font-semibold text-tinta/80">${esc(i.extra)}</span>` : ''}
+              ${i.selo ? `<span class="bg-[#F5B623] text-tinta text-[0.65rem] font-bold uppercase italic px-2 py-0.5 rounded-full border-2 border-tinta">★ ${esc(i.selo)}</span>` : ''}
+              ${i.obs ? `<span class="text-xs text-tinta/60">(${esc(i.obs)})</span>` : ''}
+            </div>
+          </li>`;
+      }).join('');
+    })();
+
     /* O aviso de cada novo cadastro chega no WhatsApp da organização pelo sistema
        (configurado no Vercel — veja COMO-PUBLICAR.txt). */
 
